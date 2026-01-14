@@ -11,7 +11,7 @@
 | 第 2-49 頁 程式 2.34 | 程式碼誤植 | 範例誤用 MinMaxScaler | 將整段程式改為 StandardScaler：<br>![](https://github.com/user-attachments/assets/17b729eb-741e-4f90-af0c-d9fdccc237c7) |
 | 第 3-6 頁 程式 3.2 | 程式碼誤植 | plt.scatter('Annual Income (k$)') | plt.xlabel('Annual Income (k$)') |
 | 第 5-12 頁 程式 5.4 | 程式碼說明補充 | 書中僅示範 `train_test_split`，未明確說明特徵 X 與目標變數 y 的分離 | 補充說明需先將資料分為特徵與目標變數：<br>X = df_data.drop('target', axis=1)<br>y = df_data['target'] |
-
+| 第 9-4 頁 圖 9.4 | 圖片說明缺漏 | 圖片未附上對應說明文字 | 補上圖片說明：「圖 9.4　偏差與變異的關係示意」 |
 
 
 
