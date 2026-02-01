@@ -17,3 +17,4 @@
 | 第 6-34 頁 程式 6.12 | 程式碼說明補充 | 模型使用 `C=1`，但圖表標題固定寫成 `C=5`：<br>plt.title(f'C=5\nSVC with polynomial (degree 3) kernel\n Accuracy: {accuracy:.2f}') | 改用變數統一管理參數，確保模型設定與標題顯示一致：<br><br>param_c = 1<br>poly_svc_model = svm.SVC(..., C=param_c)<br>...略...<br>plt.title(f'C={param_c}\nSVC with polynomial (degree 3) kernel\n Accuracy: {accuracy:.2f}') |
 | -------------- | ---- | ------------------------- | ---------------------------------- |
 | 第 6-41 頁 6.4.1 | 文字敘述 | 文中提到 Kaggle 資料集包含 100 筆資料 | 修正為 30 筆 |
+| 第 6-42 頁 程式 6.17 | 程式碼誤植 | df_data = pd.read_csv('../dataset/auto_mpg.csv') | 修正為正確的資料集檔名：<br>df_data = pd.read_csv('../dataset/SalaryData.csv') |
