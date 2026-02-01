@@ -18,3 +18,7 @@
 | -------------- | ---- | ------------------------- | ---------------------------------- |
 | 第 6-41 頁 6.4.1 | 文字敘述 | 文中提到 Kaggle 資料集包含 100 筆資料 | 修正為 30 筆 |
 | 第 6-42 頁 程式 6.17 | 程式碼誤植 | df_data = pd.read_csv('../dataset/auto_mpg.csv') | 修正為正確的資料集檔名：<br>df_data = pd.read_csv('../dataset/SalaryData.csv') |
+
+
+感謝以下讀者協助回報勘誤與提供寶貴建議：
+- [lancelotyang1225](https://github.com/lancelotyang1225)
