@@ -12,6 +12,6 @@
 | 第 3-6 頁 程式 3.2 | 程式碼誤植 | plt.scatter('Annual Income (k$)') | plt.xlabel('Annual Income (k$)') |
 | 第 5-12 頁 程式 5.4 | 程式碼說明補充 | 書中僅示範 `train_test_split`，未明確說明特徵 X 與目標變數 y 的分離 | 補充說明需先將資料分為特徵與目標變數：<br>X = df_data.drop('target', axis=1)<br>y = df_data['target'] |
 | 第 9-4 頁 圖 9.4 | 圖片說明缺漏 | 圖片未附上對應說明文字 | 補上圖片說明：「圖 9.4　偏差與變異的關係示意」 |
-
-
+| 第 6-26 頁 程式 6.5 | 程式碼缺漏 | 程式中呼叫 `scatter.legend_elements()`，但前面未定義 `scatter` 變數 | 在繪製散佈圖時先接住回傳物件：<br><br># 繪製散佈圖<br>scatter = plt.scatter(X_embedded[:, 0], X_embedded[:, 1], c=y, cmap=plt.cm.Paired)<br># 添加圖例<br>plt.legend(*scatter.legend_elements(), title="Digits", bbox_to_anchor=(1, 0.8))<br>plt.xlabel('T-SNE 1')<br>plt.ylabel('T-SNE 2')<br>plt.show() |
+| 第 6 章 程式 6.8、6.10、6.12、6.14、6.16 | 程式碼缺漏 | 書中與範例程式皆僅繪製散點圖，未加入圖例顯示，導致不同類別顏色對應不易辨識 | 於繪製散點圖後補上圖例設定：<br><br># 繪製散點圖<br>scatter = plt.scatter(X0, X1, c=y, cmap=plt.cm.Paired, s=20, edgecolors='k')<br># 添加圖例<br>plt.legend(*scatter.legend_elements(), title="Digits", bbox_to_anchor=(1, 0.8))<br><br>使各類別在視覺化結果中能清楚對應與辨識 |
 
